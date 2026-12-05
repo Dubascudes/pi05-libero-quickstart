@@ -1,0 +1,6 @@
+lerobot[pi,libero]==0.7.0
+jupyterlab
+ipykernel
+ipywidgets
+imageio[ffmpeg]
+matplotlib

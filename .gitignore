@@ -1,0 +1,6 @@
+checkpoints/
+recordings/
+datasets/
+.libero/
+.ipynb_checkpoints/
+__pycache__/
